@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+*.csv
+cricketfinal.csv
+*.pkl
+__pycache__/
+*.pyc
